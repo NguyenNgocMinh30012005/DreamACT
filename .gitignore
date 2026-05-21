@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+data/*.npz
+experiments/
+results/tables/*.json
+results/videos/*.gif
+results/videos/*.mp4
